@@ -9,6 +9,27 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class GameRulesTest {
     @Test
+    void capturingOnEnemyEntryAllowsImmediateRecaptureOnOneOrSix() {
+        for (int reply = 1; reply <= 6; reply++) {
+            Game game = game(1, reply);
+            Marble attacker = place(game, 0, 0, 13);
+            Marble victim = place(game, 1, 0, 0);
+            rollAndPlay(game, 0);
+            assertEquals(GameBoard.HOME, victim.position());
+            assertEquals(14, attacker.position());
+            game.advanceRoll();
+            if (reply == 1 || reply == 6) {
+                assertSame(attacker, game.legalMove(0).captured());
+                game.playAction(0);
+                assertEquals(GameBoard.HOME, attacker.position());
+                assertEquals(0, victim.position());
+            } else {
+                assertEquals(0, game.actionMask());
+                assertEquals(14, attacker.position());
+            }
+        }
+    }
+    @Test
     void rolloutCopiesThePendingAssistedMoveAndUsesIndependentDice() {
         AtomicInteger diceCalls = new AtomicInteger();
         Game source = Game.headless(seat -> { diceCalls.incrementAndGet(); return 6; }, 0, 800);

@@ -60,11 +60,16 @@ public final class LookaheadPolicy implements Policy {
         int legal = game.actionMask();
         float[] logits = actor.logits(observation);
         int original = Policy.bestLegal(logits, legal);
+        // Capturing on an enemy entry square creates an immediate re-entry threat.
+        // Do not let a confident actor prevent search from checking alternatives.
+        Marble captured = game.legalMove(original).captured();
+        boolean entryCapture = captured != null && captured.position() == 0
+            && captured.player().team() != game.currentPlayer.team();
         int candidates = 1 << original;
         boolean homeIncluded = game.legalMove(original).marble().position() == GameBoard.HOME;
         for (int action = 0; action < 4; action++) {
             if (action == original || (legal & (1 << action)) == 0
-                || logits[original] - logits[action] > margin) {
+                || (!entryCapture && logits[original] - logits[action] > margin)) {
                 continue;
             }
             boolean home = game.legalMove(action).marble().position() == GameBoard.HOME;
@@ -84,7 +89,7 @@ public final class LookaheadPolicy implements Policy {
         SplittableRandom random = new SplittableRandom(positionSeed(game));
         float[] totals = new float[4];
         for (int sample = 0; sample < samples; sample++) {
-            dice.sample(random);
+            dice.sampleBalanced(random, sample);
             for (int actions = candidates; actions != 0; actions &= actions - 1) {
                 int action = Integer.numberOfTrailingZeros(actions);
                 dice.reset();
@@ -149,6 +154,7 @@ public final class LookaheadPolicy implements Policy {
         private final int[][] values;
         private final int[] offsets = new int[4];
         private final int length;
+        private final int[][] firstRolls = new int[4][6];
 
         MatchedDice(int length) {
             this.length = length;
@@ -160,6 +166,24 @@ public final class LookaheadPolicy implements Policy {
                 for (int seat = 0; seat < 4; seat++) {
                     values[seat][roll] = random.nextInt(1, 7);
                 }
+            }
+        }
+
+        void sampleBalanced(SplittableRandom random, int sample) {
+            sample(random);
+            int index = sample % 6;
+            for (int seat = 0; seat < 4; seat++) {
+                if (index == 0) {
+                    for (int i = 0; i < 6; i++) firstRolls[seat][i] = i + 1;
+                    for (int i = 5; i > 0; i--) {
+                        int j = random.nextInt(i + 1);
+                        int swap = firstRolls[seat][i];
+                        firstRolls[seat][i] = firstRolls[seat][j];
+                        firstRolls[seat][j] = swap;
+                    }
+                }
+                // Each seat independently sees every opening face once per six samples.
+                values[seat][0] = firstRolls[seat][index];
             }
         }
 
