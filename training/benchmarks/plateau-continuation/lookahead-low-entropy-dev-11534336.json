@@ -1,0 +1,44 @@
+{
+  "rules_schema": 3,
+  "actor_sha256": "d23b06287cd6ae53652020574c2c650ad026afe91d39eccbccbc9a679848e0ad",
+  "value_sha256": "0fd19f2f4fe6eff5cf16e25041ed541287a26ac1bbd67a906f6df7eb0f45d026",
+  "opponent_actor_sha256": "f0b532ff01fd31be6991567d6f83f6c5c9561d71d16e1e57da151243b476dce7",
+  "opponent_value_sha256": "5c908a82a2f1adf0c83d26c8b058af3c5ecb3a71e7d36bf8e36bb51a967c985c",
+  "preset": "deep",
+  "settings": [
+    16,
+    12,
+    1.0,
+    0.025,
+    "heuristic"
+  ],
+  "opponent": "lookahead",
+  "seed": 202612071,
+  "pairs": 512,
+  "workers": 4,
+  "elapsed_seconds": 13.27,
+  "results": {
+    "games": 1024,
+    "wins": 512,
+    "losses": 512,
+    "unfinished": 0,
+    "win_rate": 0.5,
+    "win_rate_ci95": [
+      0.4716796875,
+      0.5283203125
+    ],
+    "unfinished_rate": 0.0,
+    "mean_turns": 427.501953125,
+    "mean_rolls": 513.6875,
+    "mean_completed": 6.666015625,
+    "mean_opponent_completed": 6.7265625
+  },
+  "decisions": 166524,
+  "searched": 29628,
+  "changed": 1344,
+  "latency": {
+    "p50_upper_ms": 0.032768,
+    "p95_upper_ms": 1.048576,
+    "p99_upper_ms": 1.048576
+  }
+}

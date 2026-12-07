@@ -292,3 +292,16 @@ policy and no material regression against the heuristic before promotion.
 Validation: 13 Python integration tests passed, including serial/parallel
 reproducibility against the deployed lookahead opponent. A short fresh-model
 training run validates the new opponent path only; it is not a candidate model.
+
+## Continuation deployment, 2026-12-06
+
+Added 1,048,576 decisions with the original settings and 2,097,152 from the
+promoted checkpoint with learning rate 0.00003 and entropy coefficient 0.002.
+Both used 20% deployed lookahead opponents. Selected the lower-entropy
+11,010,048 checkpoint on 1,024 development games (51.95%). Its independent
+4,096-game holdout won 2,004 (48.93%, paired CI 47.56–50.29%). This is not
+a demonstrated strength improvement and does not pass the earlier strict
+promotion gate. Deployed as an experimental replacement at the owner's
+request; the previous default actor remains available as the alternate.
+Python/Java actor parity passed 384 decisions; value parity passed 8,192
+positions (maximum error 2.98e-7). All 13 integration tests passed.
