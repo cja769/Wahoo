@@ -265,3 +265,30 @@ Each matchup used 1,024 mirrored seed pairs.
 
 Java and Python agreed on all 384 masked decisions checked during
 promotion. Those actors remain in repository history with the six-space implementation.
+
+## Plateau audit, 2026-12-06
+
+The trainer already uses sparse terminal rewards and a historical opponent pool.
+However, that pool previously used direct actors, whereas production uses search.
+`--lookahead-opponent models/best.wah` now assigns 20% of games to the production
+approved lookahead policy with its matching `.wav`; the remaining 80% retain the
+existing pool. Actor/value hashes are recorded in the run config so resuming
+cannot silently change this opponent. Use a copied, immutable model pair for
+long-lived experiments. This is opt-in and does not change existing runs.
+
+A development test of `deep-ppo` search continuation against production's
+heuristic continuation used the same current actor/value pair, seed 202612061,
+and 512 mirrored pairs. It won 522/1024 games (50.98%, paired 95% CI
+48.24–53.71%). This does not justify changing production search. See
+`benchmarks/plateau-audit/deep-ppo-development.json` for hashes and diagnostics.
+
+The next full experiment should fork the retained promoted PPO checkpoint into
+a fresh run with the lookahead opponent enabled, retaining an unchanged control.
+Do not restart from random weights or substitute an exported actor for a complete
+PPO optimizer/critic checkpoint. Select on development fixtures, then require an
+independent held-out win-rate interval above 50% against the deployed search
+policy and no material regression against the heuristic before promotion.
+
+Validation: 13 Python integration tests passed, including serial/parallel
+reproducibility against the deployed lookahead opponent. A short fresh-model
+training run validates the new opponent path only; it is not a candidate model.

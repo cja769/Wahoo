@@ -1,5 +1,6 @@
 """Run or resume Maskable PPO against a rotating population of Wahoo opponents."""
 import argparse
+import hashlib
 from collections import deque
 from contextlib import contextmanager
 import json
@@ -95,6 +96,13 @@ def train(args):
     }
     if args.shared_moves:
         settings["actor"] = "shared-move-v1"
+    if args.lookahead_opponent:
+        actor = args.lookahead_opponent.resolve()
+        if not actor.is_file() or not actor.with_suffix(".wav").is_file():
+            raise ValueError("Lookahead opponent requires an actor and matching .wav value head")
+        settings["lookahead_opponent"] = str(actor)
+        settings["lookahead_actor_sha256"] = hashlib.sha256(actor.read_bytes()).hexdigest()
+        settings["lookahead_value_sha256"] = hashlib.sha256(actor.with_suffix(".wav").read_bytes()).hexdigest()
     sample_count = args.envs * args.rollout
     if args.batch < 2 or sample_count % args.batch:
         raise ValueError("--batch must be at least 2 and divide --envs times --rollout")
@@ -108,7 +116,12 @@ def train(args):
         if not args.resume:
             write_json(config_file, settings)
         pool = (SharedOpponentPool if args.shared_moves else OpponentPool)(run)
-        env = WahooVecEnv(args.envs, args.workers, args.turn_limit, pool.pick)
+        def pick_opponent(rng):
+            # Retain historical opponents while exposing the learner to deployed search.
+            if args.lookahead_opponent and rng.random() < 0.20:
+                return "lookahead:" + str(args.lookahead_opponent.resolve())
+            return pool.pick(rng)
+        env = WahooVecEnv(args.envs, args.workers, args.turn_limit, pick_opponent)
         try:
             if args.resume:
                 checkpoint = json.loads(marker.read_text())
@@ -193,6 +206,8 @@ def parser():
     cli.add_argument("--run", required=True, type=Path)
     cli.add_argument("--resume", action="store_true")
     cli.add_argument("--shared-moves", action="store_true")
+    cli.add_argument("--lookahead-opponent", type=Path,
+                     help="Use this .wah actor with its matching .wav and deployed lookahead in 20%% of games")
     cli.add_argument("--warm-start", type=Path, help="Compatible dense PPO checkpoint to imitate")
     cli.add_argument("--device", default="cpu")
     for name, default in {

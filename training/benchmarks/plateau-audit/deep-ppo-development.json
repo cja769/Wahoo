@@ -1,0 +1,6190 @@
+{
+  "rules_schema": 3,
+  "actor_sha256": "f0b532ff01fd31be6991567d6f83f6c5c9561d71d16e1e57da151243b476dce7",
+  "value_sha256": "5c908a82a2f1adf0c83d26c8b058af3c5ecb3a71e7d36bf8e36bb51a967c985c",
+  "opponent_actor_sha256": "f0b532ff01fd31be6991567d6f83f6c5c9561d71d16e1e57da151243b476dce7",
+  "opponent_value_sha256": "5c908a82a2f1adf0c83d26c8b058af3c5ecb3a71e7d36bf8e36bb51a967c985c",
+  "preset": "deep-ppo",
+  "settings": [
+    16,
+    12,
+    1.0,
+    0.015,
+    "ppo"
+  ],
+  "opponent": "lookahead",
+  "seed": 202612061,
+  "pairs": 512,
+  "workers": 4,
+  "elapsed_seconds": 71.52,
+  "results": {
+    "games": 1024,
+    "wins": 522,
+    "losses": 502,
+    "unfinished": 0,
+    "win_rate": 0.509765625,
+    "win_rate_ci95": [
+      0.482421875,
+      0.537109375
+    ],
+    "unfinished_rate": 0.0,
+    "mean_turns": 425.166015625,
+    "mean_rolls": 510.947265625,
+    "mean_completed": 6.7177734375,
+    "mean_opponent_completed": 6.615234375
+  },
+  "decisions": 164223,
+  "searched": 32062,
+  "changed": 2334,
+  "latency": {
+    "p50_upper_ms": 0.032768,
+    "p95_upper_ms": 16.777216,
+    "p99_upper_ms": 16.777216
+  },
+  "examples": [
+    {
+      "dice_seed": 3494570744749837978,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 236,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.044025455,
+      "original": {
+        "source": 4,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 29,
+        "destination": 32,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 3252449668961213418,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 44,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.032239657,
+      "original": {
+        "source": 5,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 19,
+        "destination": 21,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 3252449668961213418,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 132,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.042781543,
+      "original": {
+        "source": 26,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 55,
+        "destination": 56,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4040273386471394415,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 180,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.034353174,
+      "original": {
+        "source": 16,
+        "destination": 18,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4040273386471394415,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 93,
+      "seat": 3,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.04058029,
+      "original": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 7,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8638700169017228029,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 172,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05335337,
+      "original": {
+        "source": 2,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 12,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2130049185777973815,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 67,
+      "seat": 2,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.028936496,
+      "original": {
+        "source": 19,
+        "destination": 23,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 1,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3122841970356221794,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 88,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.030562123,
+      "original": {
+        "source": 40,
+        "destination": 43,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 5,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3122841970356221794,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 80,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.04687621,
+      "original": {
+        "source": 15,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 11,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8442083704933088198,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 35,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.016972395,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 15,
+        "destination": 17,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8442083704933088198,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 59,
+      "seat": 3,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.034926172,
+      "original": {
+        "source": 31,
+        "destination": 35,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 2,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6190787879897208425,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 118,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.021356026,
+      "original": {
+        "source": 21,
+        "destination": 26,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 32,
+        "destination": 37,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6190787879897208425,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 41,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.057188302,
+      "original": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 17,
+        "destination": 21,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7048920662928766124,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 340,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.10283629,
+      "original": {
+        "source": 9,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 36,
+        "destination": 42,
+        "capture_seat": -1,
+        "danger": 0.16666667
+      }
+    },
+    {
+      "dice_seed": 7048920662928766124,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 105,
+      "seat": 3,
+      "die": 4,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.025648316,
+      "original": {
+        "source": 15,
+        "destination": 19,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8661093549037844043,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 131,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.03232195,
+      "original": {
+        "source": 22,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 11,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8661093549037844043,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 282,
+      "seat": 3,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.21222442,
+      "original": {
+        "source": 52,
+        "destination": 53,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 48,
+        "destination": 49,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3392991406244302077,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 143,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.058444787,
+      "original": {
+        "source": 8,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3367946802056370415,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 255,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.0817583,
+      "original": {
+        "source": 6,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 14,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4357699022099637214,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 342,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.073515795,
+      "original": {
+        "source": 36,
+        "destination": 39,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 7,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4357699022099637214,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 478,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.1319756,
+      "original": {
+        "source": 43,
+        "destination": 45,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 13,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2490681600279428776,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 322,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.061240435,
+      "original": {
+        "source": 12,
+        "destination": 18,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 44,
+        "destination": 50,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2490681600279428776,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 148,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.06220919,
+      "original": {
+        "source": 18,
+        "destination": 19,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1400594704037834875,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 16,
+      "seat": 2,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.017481953,
+      "original": {
+        "source": 4,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7925733852098861802,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 70,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.052282255,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 35,
+        "destination": 37,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 3722009928426684296,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 265,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.071578704,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 5,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4136645584292666082,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 62,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.042537343,
+      "original": {
+        "source": 1,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 34,
+        "destination": 36,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5547789395222739700,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 98,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.071688764,
+      "original": {
+        "source": 16,
+        "destination": 21,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5547789395222739700,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 337,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.016367227,
+      "original": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 4,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6418798524222591637,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 67,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.041070838,
+      "original": {
+        "source": 18,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2316655207364113185,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 224,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.042895366,
+      "original": {
+        "source": 13,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 9,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2316655207364113185,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 130,
+      "seat": 1,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.06787624,
+      "original": {
+        "source": 23,
+        "destination": 28,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 5,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2652186386603424156,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 150,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03594486,
+      "original": {
+        "source": 7,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 55,
+        "destination": 56,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 302234055589206053,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 263,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.0672698,
+      "original": {
+        "source": 12,
+        "destination": 17,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 302234055589206053,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 305,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.081777774,
+      "original": {
+        "source": 26,
+        "destination": 30,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 4,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4185822588933920887,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 41,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 2,
+      "assisting": false,
+      "estimated_gain": 0.023393234,
+      "original": {
+        "source": 8,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4185822588933920887,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 296,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.032360315,
+      "original": {
+        "source": 7,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 22,
+        "destination": 26,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 870274605782871476,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 205,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.11156404,
+      "original": {
+        "source": 43,
+        "destination": 44,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 2,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 870274605782871476,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 131,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.044897217,
+      "original": {
+        "source": 7,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 18,
+        "destination": 21,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 905258308565495389,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 312,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.074254654,
+      "original": {
+        "source": 23,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 16,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 905258308565495389,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 266,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.027397236,
+      "original": {
+        "source": 9,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 25,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6564903065429929799,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 99,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03203523,
+      "original": {
+        "source": 6,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 3,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6564903065429929799,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 89,
+      "seat": 3,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.06414974,
+      "original": {
+        "source": 15,
+        "destination": 21,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4691633686130666846,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 93,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.040915757,
+      "original": {
+        "source": 11,
+        "destination": 14,
+        "capture_seat": 1,
+        "danger": 0.25
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 4691633686130666846,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 400,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.09513023,
+      "original": {
+        "source": 41,
+        "destination": 43,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2948047685686665326,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 128,
+      "seat": 3,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.059729535,
+      "original": {
+        "source": 29,
+        "destination": 33,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 10,
+        "destination": 14,
+        "capture_seat": 0,
+        "danger": 0.16666667
+      }
+    },
+    {
+      "dice_seed": 1618744403166234491,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 190,
+      "seat": 3,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.053813417,
+      "original": {
+        "source": 29,
+        "destination": 34,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 8,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7757631531221027345,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 211,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.06645452,
+      "original": {
+        "source": 38,
+        "destination": 40,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1816462342031975444,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 27,
+      "seat": 3,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.041565586,
+      "original": {
+        "source": 15,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 6574385429396110341,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 308,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07264144,
+      "original": {
+        "source": 39,
+        "destination": 45,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6574385429396110341,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 169,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.025910378,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 4,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5422991503612750292,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 155,
+      "seat": 2,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.04221517,
+      "original": {
+        "source": 26,
+        "destination": 31,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 19,
+        "destination": 24,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 79093664935557936,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 189,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.045520384,
+      "original": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 16,
+        "destination": 19,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 79093664935557936,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 102,
+      "seat": 3,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.030278081,
+      "original": {
+        "source": 38,
+        "destination": 39,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 13,
+        "destination": 14,
+        "capture_seat": 0,
+        "danger": 0.16666667
+      }
+    },
+    {
+      "dice_seed": 1096954318265846898,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 95,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.02329277,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 10,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1096954318265846898,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 92,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05163173,
+      "original": {
+        "source": 16,
+        "destination": 18,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1382512989681765269,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 219,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05020945,
+      "original": {
+        "source": 14,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1382512989681765269,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 82,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.023958474,
+      "original": {
+        "source": 12,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7475719161101758238,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 17,
+      "seat": 2,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.028188735,
+      "original": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 3,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7475719161101758238,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 56,
+      "seat": 1,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07660929,
+      "original": {
+        "source": 2,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 25,
+        "destination": 30,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7358996266084446559,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 93,
+      "seat": 1,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.04869433,
+      "original": {
+        "source": 20,
+        "destination": 23,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6345102436050971710,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 188,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.038717728,
+      "original": {
+        "source": 14,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6345102436050971710,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 119,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.029402435,
+      "original": {
+        "source": 8,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5276070148655934513,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 233,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.06826376,
+      "original": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 18,
+        "destination": 23,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5276070148655934513,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 96,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.049410086,
+      "original": {
+        "source": 9,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 43,
+        "destination": 45,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 6891036670092848166,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 76,
+      "seat": 3,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07521424,
+      "original": {
+        "source": 33,
+        "destination": 37,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1690336244653421202,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 106,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.030076722,
+      "original": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 21,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1690336244653421202,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 134,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.028483957,
+      "original": {
+        "source": 7,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4937448476584543332,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 260,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.055247266,
+      "original": {
+        "source": 30,
+        "destination": 36,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4937448476584543332,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 255,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05319758,
+      "original": {
+        "source": 5,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 10,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 126476201759386106,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 337,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.04882304,
+      "original": {
+        "source": 9,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 3,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 126476201759386106,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 308,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.034318607,
+      "original": {
+        "source": 8,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8939895308398516803,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 314,
+      "seat": 2,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.08378754,
+      "original": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 15,
+        "destination": 19,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8939895308398516803,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 259,
+      "seat": 1,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.0459732,
+      "original": {
+        "source": 32,
+        "destination": 38,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 22,
+        "destination": 28,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6851110004681899915,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 68,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 2,
+      "assisting": false,
+      "estimated_gain": 0.060617823,
+      "original": {
+        "source": 26,
+        "destination": 28,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 9095217567648958690,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 334,
+      "seat": 2,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.08754175,
+      "original": {
+        "source": 25,
+        "destination": 29,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 9,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3883739775300377262,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 90,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.0397798,
+      "original": {
+        "source": 39,
+        "destination": 42,
+        "capture_seat": 3,
+        "danger": 0.16666667
+      },
+      "lookahead": {
+        "source": 14,
+        "destination": 17,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7715092477575204719,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 68,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.057223707,
+      "original": {
+        "source": 11,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 44,
+        "destination": 48,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7715092477575204719,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 285,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.032990098,
+      "original": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 25,
+        "destination": 29,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8179936973940670482,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 135,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.04536881,
+      "original": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 12,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8179936973940670482,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 113,
+      "seat": 3,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.077332854,
+      "original": {
+        "source": 5,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 31,
+        "destination": 32,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7164682019763479892,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 111,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.02486072,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 3,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7164682019763479892,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 91,
+      "seat": 3,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.055786032,
+      "original": {
+        "source": 2,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 7,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4967701170725409357,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 304,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.04487439,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 45,
+        "destination": 47,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 4967701170725409357,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 246,
+      "seat": 3,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.059411515,
+      "original": {
+        "source": 16,
+        "destination": 22,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 27,
+        "destination": 33,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7446106844733557170,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 247,
+      "seat": 3,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.059758704,
+      "original": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 8,
+        "destination": 14,
+        "capture_seat": 0,
+        "danger": 0.16666667
+      }
+    },
+    {
+      "dice_seed": 6870792512609068024,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 99,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.032382768,
+      "original": {
+        "source": 13,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 45,
+        "destination": 47,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 6870792512609068024,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 90,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.02842345,
+      "original": {
+        "source": 13,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 7,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5593314564334909032,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 264,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.102554165,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 23,
+        "destination": 25,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 5593314564334909032,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 277,
+      "seat": 3,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.103515506,
+      "original": {
+        "source": 38,
+        "destination": 44,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 917771365356592348,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 250,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.061295908,
+      "original": {
+        "source": 6,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 917771365356592348,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 260,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 2,
+      "assisting": false,
+      "estimated_gain": 0.04039709,
+      "original": {
+        "source": 15,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3153885214651595267,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 238,
+      "seat": 1,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.026467005,
+      "original": {
+        "source": 30,
+        "destination": 35,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 903243993617137203,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 157,
+      "seat": 1,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.045927208,
+      "original": {
+        "source": 13,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 844676222078354109,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 377,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.11164101,
+      "original": {
+        "source": 15,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 844676222078354109,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 375,
+      "seat": 3,
+      "die": 5,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.11967928,
+      "original": {
+        "source": 33,
+        "destination": 38,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6877763849328598385,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 154,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.06511301,
+      "original": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 16,
+        "destination": 19,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6877763849328598385,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 195,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.049709897,
+      "original": {
+        "source": 33,
+        "destination": 35,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 28,
+        "destination": 30,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6063357995369667904,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 56,
+      "seat": 2,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.02304549,
+      "original": {
+        "source": 4,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6063357995369667904,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 45,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.052273173,
+      "original": {
+        "source": 13,
+        "destination": 14,
+        "capture_seat": 2,
+        "danger": 0.16666667
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 9207906302511621298,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 160,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07723879,
+      "original": {
+        "source": 4,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 45,
+        "destination": 48,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 9207906302511621298,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 205,
+      "seat": 3,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.037527442,
+      "original": {
+        "source": 6,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 38,
+        "destination": 43,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7985740434635123351,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 125,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 2,
+      "assisting": false,
+      "estimated_gain": 0.031159798,
+      "original": {
+        "source": 32,
+        "destination": 34,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7985740434635123351,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 290,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.016250992,
+      "original": {
+        "source": 13,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 3,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 982961813400323632,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 126,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.035440136,
+      "original": {
+        "source": 37,
+        "destination": 43,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4535001972450056469,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 92,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.03491664,
+      "original": {
+        "source": 26,
+        "destination": 31,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 4,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4535001972450056469,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 35,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.033268645,
+      "original": {
+        "source": 9,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 6,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8120252725694696919,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 73,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05167107,
+      "original": {
+        "source": 41,
+        "destination": 47,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8120252725694696919,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 66,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.027019253,
+      "original": {
+        "source": 5,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4502837862167522978,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 77,
+      "seat": 2,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.0664242,
+      "original": {
+        "source": 11,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 29,
+        "destination": 34,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 4502837862167522978,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 290,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.026557049,
+      "original": {
+        "source": 30,
+        "destination": 32,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2659831499038215103,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 35,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.044742715,
+      "original": {
+        "source": 3,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 26,
+        "destination": 29,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2280898897852392491,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 130,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.060606975,
+      "original": {
+        "source": 12,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6661849587692890768,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 238,
+      "seat": 2,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.058960497,
+      "original": {
+        "source": 4,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 17,
+        "destination": 22,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6661849587692890768,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 212,
+      "seat": 3,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07249863,
+      "original": {
+        "source": 8,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 21,
+        "destination": 25,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 720989074256971170,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 93,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05167978,
+      "original": {
+        "source": 26,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 720989074256971170,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 74,
+      "seat": 3,
+      "die": 5,
+      "six_streak": 2,
+      "assisting": false,
+      "estimated_gain": 0.05810352,
+      "original": {
+        "source": 6,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 14,
+        "destination": 19,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8788751671616670275,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 197,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.055068772,
+      "original": {
+        "source": 26,
+        "destination": 32,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8788751671616670275,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 268,
+      "seat": 1,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.09895105,
+      "original": {
+        "source": 1,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 43,
+        "destination": 49,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 5118411745686993287,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 267,
+      "seat": 2,
+      "die": 5,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.02564025,
+      "original": {
+        "source": 15,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 9060186422429550702,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 225,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.051389772,
+      "original": {
+        "source": 23,
+        "destination": 29,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 2,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 9060186422429550702,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 170,
+      "seat": 1,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.068441845,
+      "original": {
+        "source": 1,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 22,
+        "destination": 25,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2527520879417131823,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 411,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": true,
+      "estimated_gain": 0.031309128,
+      "original": {
+        "source": 11,
+        "destination": 14,
+        "capture_seat": -1,
+        "danger": 0.16666667
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.16666667
+      }
+    },
+    {
+      "dice_seed": 5279650310539839450,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 81,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.078362666,
+      "original": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 25,
+        "destination": 31,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5279650310539839450,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 276,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 2,
+      "assisting": false,
+      "estimated_gain": 0.046518326,
+      "original": {
+        "source": 10,
+        "destination": 14,
+        "capture_seat": 2,
+        "danger": 0.16666667
+      },
+      "lookahead": {
+        "source": 28,
+        "destination": 32,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5536486096935873387,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 340,
+      "seat": 3,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.0944343,
+      "original": {
+        "source": 23,
+        "destination": 29,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 2,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3750158896813454981,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 64,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.071013786,
+      "original": {
+        "source": 31,
+        "destination": 37,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.16666667
+      }
+    },
+    {
+      "dice_seed": 3750158896813454981,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 388,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.037165124,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 7,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 6809573106929115993,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 108,
+      "seat": 2,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.028032849,
+      "original": {
+        "source": 4,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 12,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6809573106929115993,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 340,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.093378104,
+      "original": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 24,
+        "destination": 25,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8860036569525729543,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 278,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07309375,
+      "original": {
+        "source": 37,
+        "destination": 41,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 16,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2384666096692300306,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 180,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.022381345,
+      "original": {
+        "source": 7,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2384666096692300306,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 133,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.025773188,
+      "original": {
+        "source": 10,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 6,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3068947501174053382,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 145,
+      "seat": 2,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03441562,
+      "original": {
+        "source": 8,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7973793619864721790,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 91,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.034840833,
+      "original": {
+        "source": 53,
+        "destination": 55,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 9,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7973793619864721790,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 158,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.032321263,
+      "original": {
+        "source": 45,
+        "destination": 47,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 4,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2835921084286632697,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 27,
+      "seat": 2,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.019130806,
+      "original": {
+        "source": 18,
+        "destination": 19,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2835921084286632697,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 202,
+      "seat": 3,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05471039,
+      "original": {
+        "source": 41,
+        "destination": 42,
+        "capture_seat": 2,
+        "danger": 0.25
+      },
+      "lookahead": {
+        "source": 3,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 921400866190814826,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 263,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.01672236,
+      "original": {
+        "source": 25,
+        "destination": 31,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 14,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 921400866190814826,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 217,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07957772,
+      "original": {
+        "source": 11,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3402150056276139580,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 185,
+      "seat": 2,
+      "die": 5,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.025040984,
+      "original": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 7,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3402150056276139580,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 154,
+      "seat": 3,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03573686,
+      "original": {
+        "source": 29,
+        "destination": 34,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 17,
+        "destination": 22,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8420004666227379228,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 163,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.053218007,
+      "original": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 20,
+        "destination": 25,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8420004666227379228,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 77,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.056567907,
+      "original": {
+        "source": 53,
+        "destination": 55,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 26,
+        "destination": 28,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6412222891988510686,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 78,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.023872418,
+      "original": {
+        "source": 2,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 13,
+        "destination": 17,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6412222891988510686,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 222,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.040495515,
+      "original": {
+        "source": 13,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 7,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7287107301970399553,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 338,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.061892927,
+      "original": {
+        "source": 24,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7287107301970399553,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 128,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.06279323,
+      "original": {
+        "source": 41,
+        "destination": 44,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1164941160250399227,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 217,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.04962037,
+      "original": {
+        "source": 8,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 43,
+        "destination": 47,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 1164941160250399227,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 114,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.048214734,
+      "original": {
+        "source": 9,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 1,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 886658476221244113,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 245,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.07169679,
+      "original": {
+        "source": 17,
+        "destination": 21,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 886658476221244113,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 77,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05284415,
+      "original": {
+        "source": 1,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 44,
+        "destination": 47,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7752441394970278144,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 166,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03861632,
+      "original": {
+        "source": 21,
+        "destination": 23,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 5,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8920579848508538195,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 141,
+      "seat": 2,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.037243247,
+      "original": {
+        "source": 29,
+        "destination": 30,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 55,
+        "destination": 56,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8920579848508538195,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 359,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.042128365,
+      "original": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 40,
+        "destination": 41,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8252593952247274399,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 242,
+      "seat": 2,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.025494775,
+      "original": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 9,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8252593952247274399,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 393,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.043901403,
+      "original": {
+        "source": 15,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 398675908474291282,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 97,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.02673763,
+      "original": {
+        "source": 10,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 52,
+        "destination": 55,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 398675908474291282,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 337,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.13728714,
+      "original": {
+        "source": 3,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 22,
+        "destination": 26,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4515086786553736879,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 107,
+      "seat": 2,
+      "die": 4,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.023518166,
+      "original": {
+        "source": 11,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4515086786553736879,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 206,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.019220456,
+      "original": {
+        "source": 5,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7062929796722962470,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 175,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.040366214,
+      "original": {
+        "source": 21,
+        "destination": 22,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 10,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7062929796722962470,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 39,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.049746152,
+      "original": {
+        "source": 10,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 11437167395112874,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 176,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.020403812,
+      "original": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 9,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 11437167395112874,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 536,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 2,
+      "assisting": false,
+      "estimated_gain": 0.028762877,
+      "original": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 52,
+        "destination": 55,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3427727085855118326,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 129,
+      "seat": 3,
+      "die": 6,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.093157016,
+      "original": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 11,
+        "destination": 17,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 6444726840643421428,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 308,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03434795,
+      "original": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.16666667
+      },
+      "lookahead": {
+        "source": 30,
+        "destination": 36,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6444726840643421428,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 44,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.023592459,
+      "original": {
+        "source": 13,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 7,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3608752797611935822,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 118,
+      "seat": 2,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.030828595,
+      "original": {
+        "source": 6,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 55,
+        "destination": 56,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1990712709850861220,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 116,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.024845337,
+      "original": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 24,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 1990712709850861220,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 562,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.14041884,
+      "original": {
+        "source": 6,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 18,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5105036023378869969,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 40,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.027179101,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 10,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5105036023378869969,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 107,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.037961576,
+      "original": {
+        "source": 24,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 14,
+        "destination": 17,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7929761670512484867,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 346,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.06312364,
+      "original": {
+        "source": 2,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 16,
+        "destination": 18,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7929761670512484867,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 185,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 2,
+      "assisting": false,
+      "estimated_gain": 0.06667598,
+      "original": {
+        "source": 20,
+        "destination": 22,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 37,
+        "destination": 39,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7956010145271091679,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 299,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.035570342,
+      "original": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 40,
+        "destination": 46,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7956010145271091679,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 133,
+      "seat": 3,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.037086993,
+      "original": {
+        "source": 16,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 30,
+        "destination": 34,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8305979704887229315,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 416,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.11801642,
+      "original": {
+        "source": 25,
+        "destination": 28,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 11,
+        "destination": 14,
+        "capture_seat": 1,
+        "danger": 0.16666667
+      }
+    },
+    {
+      "dice_seed": 8305979704887229315,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 1,
+      "roll": 107,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.0465524,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 46,
+        "destination": 48,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 3103060304119233930,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 201,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.057341862,
+      "original": {
+        "source": 5,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 9,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3103060304119233930,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 328,
+      "seat": 3,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.067213655,
+      "original": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 40,
+        "destination": 45,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7647906408673145646,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 191,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.09182189,
+      "original": {
+        "source": 46,
+        "destination": 48,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 8,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7647906408673145646,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 163,
+      "seat": 1,
+      "die": 6,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.042729676,
+      "original": {
+        "source": 17,
+        "destination": 23,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5703646543157217973,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 82,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.035707664,
+      "original": {
+        "source": 4,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 37,
+        "destination": 43,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 5703646543157217973,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 228,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.10920336,
+      "original": {
+        "source": 1,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 23,
+        "destination": 26,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 880050293037797527,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 318,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.04526798,
+      "original": {
+        "source": 16,
+        "destination": 17,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 6831990876849992007,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 91,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.026122868,
+      "original": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 35,
+        "destination": 41,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 917249606414014926,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 84,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.04279946,
+      "original": {
+        "source": 18,
+        "destination": 22,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 4,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 917249606414014926,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 60,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.056219514,
+      "original": {
+        "source": 13,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 10,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 4542945953138005082,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 192,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.040702883,
+      "original": {
+        "source": 11,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 3,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4542945953138005082,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 308,
+      "seat": 1,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.030297676,
+      "original": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 29,
+        "destination": 32,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7386407649056391534,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 363,
+      "seat": 2,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.070476025,
+      "original": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 39,
+        "destination": 42,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7386407649056391534,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 266,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.043278158,
+      "original": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 19,
+        "destination": 22,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 613578177260316763,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 69,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.043715607,
+      "original": {
+        "source": 9,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 44,
+        "destination": 46,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7139100576719370298,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 112,
+      "seat": 2,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.038388986,
+      "original": {
+        "source": 5,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 31,
+        "destination": 36,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7139100576719370298,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 46,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03437873,
+      "original": {
+        "source": 16,
+        "destination": 18,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 5843607456284563565,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 129,
+      "seat": 2,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.023380974,
+      "original": {
+        "source": 54,
+        "destination": 56,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5843607456284563565,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 54,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.04638141,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 12,
+        "destination": 14,
+        "capture_seat": 0,
+        "danger": 0.16666667
+      }
+    },
+    {
+      "dice_seed": 3333160683651821252,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 363,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.055473138,
+      "original": {
+        "source": 10,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 46,
+        "destination": 49,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2544402315990938091,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 222,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.02857379,
+      "original": {
+        "source": 12,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2544402315990938091,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 94,
+      "seat": 1,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.020240625,
+      "original": {
+        "source": 2,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 8,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8428790863244610212,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 132,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.077086605,
+      "original": {
+        "source": 44,
+        "destination": 48,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3233335856097580582,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 133,
+      "seat": 3,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.029579977,
+      "original": {
+        "source": 20,
+        "destination": 21,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 44,
+        "destination": 45,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 698351037704582041,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 87,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.04685038,
+      "original": {
+        "source": 19,
+        "destination": 25,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 698351037704582041,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 185,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.0260456,
+      "original": {
+        "source": 6,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 18,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 1246941401413200543,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 340,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.019838333,
+      "original": {
+        "source": 5,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 40,
+        "destination": 45,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 1246941401413200543,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 0,
+      "roll": 128,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.08132124,
+      "original": {
+        "source": 13,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 43,
+        "destination": 46,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 527301892737496743,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 42,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03840523,
+      "original": {
+        "source": 20,
+        "destination": 23,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 5,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 527301892737496743,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 279,
+      "seat": 1,
+      "die": 3,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.021255493,
+      "original": {
+        "source": 9,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2499703646940039654,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 107,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.020715058,
+      "original": {
+        "source": 7,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2499703646940039654,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 33,
+      "seat": 1,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.021960199,
+      "original": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 17,
+        "destination": 23,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1332942214492972803,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 116,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.062088747,
+      "original": {
+        "source": 39,
+        "destination": 43,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 5,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 1332942214492972803,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 117,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07677517,
+      "original": {
+        "source": 19,
+        "destination": 20,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 11,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4551040241613595826,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 0,
+      "roll": 76,
+      "seat": 0,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07798766,
+      "original": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 41,
+        "destination": 47,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 5945685416296710391,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 429,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03367551,
+      "original": {
+        "source": 24,
+        "destination": 29,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5945685416296710391,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 84,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.023862323,
+      "original": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 9,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3672791516749241039,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 35,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03626529,
+      "original": {
+        "source": 13,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 1,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 3672791516749241039,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 352,
+      "seat": 1,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.030776462,
+      "original": {
+        "source": 32,
+        "destination": 35,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6615057797728760704,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 179,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05266945,
+      "original": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 6,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6615057797728760704,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 77,
+      "seat": 1,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05205968,
+      "original": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 9,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8974391517834716603,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 69,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03378271,
+      "original": {
+        "source": 6,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 33,
+        "destination": 37,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 8974391517834716603,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 136,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.05991447,
+      "original": {
+        "source": 6,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 15,
+        "destination": 17,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 5153173324720817703,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 46,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.021049669,
+      "original": {
+        "source": 4,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5153173324720817703,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 1,
+      "roll": 154,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.028627405,
+      "original": {
+        "source": 11,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4305509104863672635,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 139,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.02989296,
+      "original": {
+        "source": 16,
+        "destination": 17,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4305509104863672635,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 186,
+      "seat": 3,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.036398888,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 16,
+        "destination": 18,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 559484561401458984,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 240,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.031085074,
+      "original": {
+        "source": 15,
+        "destination": 18,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 9,
+        "destination": 12,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 559484561401458984,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 70,
+      "seat": 1,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.022607386,
+      "original": {
+        "source": 4,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 22,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 103734458482492095,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 175,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.047000248,
+      "original": {
+        "source": 11,
+        "destination": 14,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 103734458482492095,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 32,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.020888498,
+      "original": {
+        "source": 12,
+        "destination": 13,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 10,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8331695435593143668,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 76,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.018731853,
+      "original": {
+        "source": 12,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 1,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8331695435593143668,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 77,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.048447177,
+      "original": {
+        "source": 25,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 17,
+        "destination": 19,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7035929872410382444,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 33,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.0206372,
+      "original": {
+        "source": 7,
+        "destination": 9,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 3,
+        "destination": 5,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7035929872410382444,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 26,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.020534506,
+      "original": {
+        "source": 9,
+        "destination": 10,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8961679497804916078,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 178,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.07690493,
+      "original": {
+        "source": 32,
+        "destination": 37,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 20,
+        "destination": 25,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8961679497804916078,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 18,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.020355895,
+      "original": {
+        "source": 4,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 977640318402540435,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 171,
+      "seat": 0,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.06738481,
+      "original": {
+        "source": 11,
+        "destination": 15,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 33,
+        "destination": 37,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 977640318402540435,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 63,
+      "seat": 1,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.017690003,
+      "original": {
+        "source": 1,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 5,
+        "destination": 8,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4866036268948056902,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 0,
+      "roll": 390,
+      "seat": 0,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.0713101,
+      "original": {
+        "source": 48,
+        "destination": 51,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7550104360304873292,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 1,
+      "roll": 286,
+      "seat": 2,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.033115786,
+      "original": {
+        "source": 37,
+        "destination": 43,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7550104360304873292,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 1,
+      "roll": 172,
+      "seat": 3,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.06507647,
+      "original": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 44,
+        "destination": 50,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2576893405661835964,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 163,
+      "seat": 2,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.10874721,
+      "original": {
+        "source": 41,
+        "destination": 45,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2576893405661835964,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 156,
+      "seat": 1,
+      "die": 4,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.041252423,
+      "original": {
+        "source": 23,
+        "destination": 27,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 4041688481840638925,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 91,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.069299735,
+      "original": {
+        "source": 17,
+        "destination": 18,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.16666667
+      }
+    },
+    {
+      "dice_seed": 4041688481840638925,
+      "starting_seat": 3,
+      "team": 1,
+      "outcome": 1,
+      "roll": 404,
+      "seat": 3,
+      "die": 3,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.063152514,
+      "original": {
+        "source": 41,
+        "destination": 44,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 3,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 288087598516675655,
+      "starting_seat": 0,
+      "team": 0,
+      "outcome": 1,
+      "roll": 55,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.047810942,
+      "original": {
+        "source": 37,
+        "destination": 39,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 4835790675819884984,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 73,
+      "seat": 0,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.019410172,
+      "original": {
+        "source": 43,
+        "destination": 45,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 5,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 4835790675819884984,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 298,
+      "seat": 1,
+      "die": 2,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.031841952,
+      "original": {
+        "source": 0,
+        "destination": 2,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 37,
+        "destination": 39,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5520849836798144377,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 0,
+      "roll": 94,
+      "seat": 2,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.022705304,
+      "original": {
+        "source": 40,
+        "destination": 41,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 5520849836798144377,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 132,
+      "seat": 3,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.08977377,
+      "original": {
+        "source": 45,
+        "destination": 46,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 8858325327017178255,
+      "starting_seat": 3,
+      "team": 0,
+      "outcome": 1,
+      "roll": 167,
+      "seat": 2,
+      "die": 1,
+      "six_streak": 1,
+      "assisting": false,
+      "estimated_gain": 0.030702233,
+      "original": {
+        "source": 10,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 0,
+        "destination": 1,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 6192723144890737870,
+      "starting_seat": 0,
+      "team": 1,
+      "outcome": 0,
+      "roll": 399,
+      "seat": 3,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.059973318,
+      "original": {
+        "source": 34,
+        "destination": 40,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      },
+      "lookahead": {
+        "source": 5,
+        "destination": 11,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 7285069916672239765,
+      "starting_seat": 1,
+      "team": 0,
+      "outcome": 0,
+      "roll": 192,
+      "seat": 0,
+      "die": 5,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.03969345,
+      "original": {
+        "source": 11,
+        "destination": 16,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 43,
+        "destination": 48,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 7285069916672239765,
+      "starting_seat": 1,
+      "team": 1,
+      "outcome": 0,
+      "roll": 255,
+      "seat": 1,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.021720251,
+      "original": {
+        "source": 5,
+        "destination": 6,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 3,
+        "destination": 4,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    },
+    {
+      "dice_seed": 2629776292895218377,
+      "starting_seat": 2,
+      "team": 0,
+      "outcome": 1,
+      "roll": 204,
+      "seat": 0,
+      "die": 1,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.065241575,
+      "original": {
+        "source": 6,
+        "destination": 7,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 32,
+        "destination": 33,
+        "capture_seat": -1,
+        "danger": 0.083333336
+      }
+    },
+    {
+      "dice_seed": 2629776292895218377,
+      "starting_seat": 2,
+      "team": 1,
+      "outcome": 0,
+      "roll": 196,
+      "seat": 1,
+      "die": 6,
+      "six_streak": 0,
+      "assisting": false,
+      "estimated_gain": 0.02698203,
+      "original": {
+        "source": -1,
+        "destination": 0,
+        "capture_seat": -1,
+        "danger": 0.0
+      },
+      "lookahead": {
+        "source": 18,
+        "destination": 24,
+        "capture_seat": -1,
+        "danger": 0.0
+      }
+    }
+  ]
+}

@@ -130,6 +130,13 @@ public final class SimulationServer {
     }
 
     private Policy policy(String name) throws IOException {
+        if (name.startsWith("lookahead:")) {
+            String file = name.substring("lookahead:".length());
+            if (!file.endsWith(".wah")) {
+                throw new IOException("Lookahead opponents require a .wah actor and matching .wav value head");
+            }
+            return LookaheadPolicy.approved(load(file), Path.of(file.substring(0, file.length() - 4) + ".wav"));
+        }
         return switch (name) {
             case "random" -> Simulation.randomPolicy();
             case "heuristic" -> Policy.HEURISTIC;

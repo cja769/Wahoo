@@ -25,6 +25,16 @@ def test_reward_preserves_wins_and_only_uses_progress_at_cutoff():
     assert terminal_reward(-1, 0, [0.7, 0.7]) == 0
 
 
+def test_deployed_lookahead_opponent_is_reproducible():
+    from training.bridge import ROOT
+    actor = ROOT / "models" / "best.wah"
+    games = fixtures(202612062, 4)
+    with JavaBridge(1, 1, 80) as serial, JavaBridge(1, 2, 80) as parallel:
+        a = serial.benchmark("heuristic", "lookahead:" + str(actor), games)
+        b = parallel.benchmark("heuristic", "lookahead:" + str(actor), games)
+    np.testing.assert_array_equal(a, b)
+
+
 def test_vector_masks_match_java_observations_and_invalid_actions_are_rejected():
     env = WahooVecEnv(4, 2, 48, lambda _: "random")
     try:
