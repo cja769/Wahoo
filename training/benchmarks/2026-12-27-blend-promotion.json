@@ -1,0 +1,286 @@
+{
+  "dev-25": {
+    "actor_sha256": "6f97c8529a29323f585b59598e444c91fe087980432d8bf5e63987c38df52bc6",
+    "value_sha256": "e454b3cda38846437620e52dfeac08fe74cfe7dc6a4ca651cfa90e23304f71ed",
+    "opponent_actor_sha256": "d19b795c825f3eb751ead0708838f0c32282daf912435348a75c2fcad684bba1",
+    "opponent_value_sha256": "b4445b48e7dab3590f019bee0a8fdc7cddbf869f792818c13dce33ad5c4f5d8c",
+    "seed": 2026122771,
+    "pairs": 2048,
+    "settings": [
+      16,
+      12,
+      1.0,
+      0.025,
+      "heuristic"
+    ],
+    "results": {
+      "games": 4096,
+      "wins": 2050,
+      "losses": 2046,
+      "unfinished": 0,
+      "win_rate": 0.50048828125,
+      "win_rate_ci95": [
+        0.488037109375,
+        0.51318359375
+      ],
+      "unfinished_rate": 0.0,
+      "mean_turns": 431.28857421875,
+      "mean_rolls": 517.455810546875,
+      "mean_completed": 6.65576171875,
+      "mean_opponent_completed": 6.65576171875
+    },
+    "latency": {
+      "p50_upper_ms": 0.065536,
+      "p95_upper_ms": 2.097152,
+      "p99_upper_ms": 4.194304
+    }
+  },
+  "dev-50": {
+    "actor_sha256": "25c057506d572029bb88d459933af3ef01e6b63da3d247243bc1667f043df756",
+    "value_sha256": "a9b4e2e3db01a008c48a1960603d5ea2d99859c72356bcc93278ccd4d8dd9180",
+    "opponent_actor_sha256": "d19b795c825f3eb751ead0708838f0c32282daf912435348a75c2fcad684bba1",
+    "opponent_value_sha256": "b4445b48e7dab3590f019bee0a8fdc7cddbf869f792818c13dce33ad5c4f5d8c",
+    "seed": 2026122771,
+    "pairs": 2048,
+    "settings": [
+      16,
+      12,
+      1.0,
+      0.025,
+      "heuristic"
+    ],
+    "results": {
+      "games": 4096,
+      "wins": 2083,
+      "losses": 2013,
+      "unfinished": 0,
+      "win_rate": 0.508544921875,
+      "win_rate_ci95": [
+        0.4951171875,
+        0.52197265625
+      ],
+      "unfinished_rate": 0.0,
+      "mean_turns": 430.109130859375,
+      "mean_rolls": 516.047119140625,
+      "mean_completed": 6.681396484375,
+      "mean_opponent_completed": 6.6591796875
+    },
+    "latency": {
+      "p50_upper_ms": 0.065536,
+      "p95_upper_ms": 2.097152,
+      "p99_upper_ms": 4.194304
+    }
+  },
+  "dev-75": {
+    "actor_sha256": "b7d660ac0c3d6dfac2eb5b813317b9ad45504987f1f8555275eacad0f988fddc",
+    "value_sha256": "db47d0ccd5141c11507b5def607addc31eeb7ac8a598fc2263f81ee2adb1b001",
+    "opponent_actor_sha256": "d19b795c825f3eb751ead0708838f0c32282daf912435348a75c2fcad684bba1",
+    "opponent_value_sha256": "b4445b48e7dab3590f019bee0a8fdc7cddbf869f792818c13dce33ad5c4f5d8c",
+    "seed": 2026122771,
+    "pairs": 2048,
+    "settings": [
+      16,
+      12,
+      1.0,
+      0.025,
+      "heuristic"
+    ],
+    "results": {
+      "games": 4096,
+      "wins": 2080,
+      "losses": 2016,
+      "unfinished": 0,
+      "win_rate": 0.5078125,
+      "win_rate_ci95": [
+        0.494140625,
+        0.521484375
+      ],
+      "unfinished_rate": 0.0,
+      "mean_turns": 430.4443359375,
+      "mean_rolls": 516.390625,
+      "mean_completed": 6.695556640625,
+      "mean_opponent_completed": 6.676025390625
+    },
+    "latency": {
+      "p50_upper_ms": 0.065536,
+      "p95_upper_ms": 2.097152,
+      "p99_upper_ms": 4.194304
+    }
+  },
+  "holdout-2026122772": {
+    "actor_sha256": "25c057506d572029bb88d459933af3ef01e6b63da3d247243bc1667f043df756",
+    "value_sha256": "a9b4e2e3db01a008c48a1960603d5ea2d99859c72356bcc93278ccd4d8dd9180",
+    "opponent_actor_sha256": "d19b795c825f3eb751ead0708838f0c32282daf912435348a75c2fcad684bba1",
+    "opponent_value_sha256": "b4445b48e7dab3590f019bee0a8fdc7cddbf869f792818c13dce33ad5c4f5d8c",
+    "seed": 2026122772,
+    "pairs": 8192,
+    "settings": [
+      16,
+      12,
+      1.0,
+      0.025,
+      "heuristic"
+    ],
+    "results": {
+      "games": 16384,
+      "wins": 8283,
+      "losses": 8101,
+      "unfinished": 0,
+      "win_rate": 0.50555419921875,
+      "win_rate_ci95": [
+        0.498779296875,
+        0.5123291015625
+      ],
+      "unfinished_rate": 0.0,
+      "mean_turns": 430.58551025390625,
+      "mean_rolls": 516.5079345703125,
+      "mean_completed": 6.6927490234375,
+      "mean_opponent_completed": 6.66546630859375
+    },
+    "latency": {
+      "p50_upper_ms": 0.065536,
+      "p95_upper_ms": 2.097152,
+      "p99_upper_ms": 4.194304
+    }
+  },
+  "holdout-2026122773": {
+    "actor_sha256": "25c057506d572029bb88d459933af3ef01e6b63da3d247243bc1667f043df756",
+    "value_sha256": "a9b4e2e3db01a008c48a1960603d5ea2d99859c72356bcc93278ccd4d8dd9180",
+    "opponent_actor_sha256": "d19b795c825f3eb751ead0708838f0c32282daf912435348a75c2fcad684bba1",
+    "opponent_value_sha256": "b4445b48e7dab3590f019bee0a8fdc7cddbf869f792818c13dce33ad5c4f5d8c",
+    "seed": 2026122773,
+    "pairs": 8192,
+    "settings": [
+      16,
+      12,
+      1.0,
+      0.025,
+      "heuristic"
+    ],
+    "results": {
+      "games": 16384,
+      "wins": 8317,
+      "losses": 8067,
+      "unfinished": 0,
+      "win_rate": 0.50762939453125,
+      "win_rate_ci95": [
+        0.500732421875,
+        0.514404296875
+      ],
+      "unfinished_rate": 0.0,
+      "mean_turns": 430.29449462890625,
+      "mean_rolls": 516.3272094726562,
+      "mean_completed": 6.700927734375,
+      "mean_opponent_completed": 6.6806640625
+    },
+    "latency": {
+      "p50_upper_ms": 0.065536,
+      "p95_upper_ms": 2.097152,
+      "p99_upper_ms": 4.194304
+    }
+  },
+  "heuristic-candidate": {
+    "actor_sha256": "25c057506d572029bb88d459933af3ef01e6b63da3d247243bc1667f043df756",
+    "value_sha256": "a9b4e2e3db01a008c48a1960603d5ea2d99859c72356bcc93278ccd4d8dd9180",
+    "opponent_actor_sha256": null,
+    "opponent_value_sha256": null,
+    "seed": 2026122775,
+    "pairs": 4096,
+    "settings": [
+      16,
+      12,
+      1.0,
+      0.025,
+      "heuristic"
+    ],
+    "results": {
+      "games": 8192,
+      "wins": 5583,
+      "losses": 2609,
+      "unfinished": 0,
+      "win_rate": 0.6815185546875,
+      "win_rate_ci95": [
+        0.6719970703125,
+        0.6907958984375
+      ],
+      "unfinished_rate": 0.0,
+      "mean_turns": 395.7655029296875,
+      "mean_rolls": 474.8759765625,
+      "mean_completed": 7.2874755859375,
+      "mean_opponent_completed": 6.0562744140625
+    },
+    "latency": {
+      "p50_upper_ms": 0.065536,
+      "p95_upper_ms": 2.097152,
+      "p99_upper_ms": 4.194304
+    }
+  },
+  "heuristic-incumbent": {
+    "actor_sha256": "d19b795c825f3eb751ead0708838f0c32282daf912435348a75c2fcad684bba1",
+    "value_sha256": "b4445b48e7dab3590f019bee0a8fdc7cddbf869f792818c13dce33ad5c4f5d8c",
+    "opponent_actor_sha256": null,
+    "opponent_value_sha256": null,
+    "seed": 2026122775,
+    "pairs": 4096,
+    "settings": [
+      16,
+      12,
+      1.0,
+      0.025,
+      "heuristic"
+    ],
+    "results": {
+      "games": 8192,
+      "wins": 5520,
+      "losses": 2672,
+      "unfinished": 0,
+      "win_rate": 0.673828125,
+      "win_rate_ci95": [
+        0.664306640625,
+        0.68310546875
+      ],
+      "unfinished_rate": 0.0,
+      "mean_turns": 396.11474609375,
+      "mean_rolls": 475.309814453125,
+      "mean_completed": 7.267822265625,
+      "mean_opponent_completed": 6.0767822265625
+    },
+    "latency": {
+      "p50_upper_ms": 0.065536,
+      "p95_upper_ms": 2.097152,
+      "p99_upper_ms": 2.097152
+    }
+  },
+  "pooled_holdout": {
+    "wins": 16600,
+    "games": 32768,
+    "rate": 0.506591796875,
+    "ci95": [
+      0.501678466796875,
+      0.511444091796875
+    ]
+  },
+  "heuristic_delta": {
+    "delta": 0.0076904296875,
+    "ci95": [
+      -0.0035400390625,
+      0.01904296875
+    ]
+  },
+  "legacy_actor_parity": {
+    "decisions": 384,
+    "max_logit_error": 7.62939453125e-06
+  },
+  "legacy_value_parity": {
+    "positions": 8192,
+    "max_error": 2.980232238769531e-07,
+    "range": [
+      -1.047324776649475,
+      0.3826744556427002
+    ]
+  },
+  "training_tests": "13 passed",
+  "model": "50/50 interpolation of live 11,010,048 checkpoint and trained 11,796,480 checkpoint, including actor and value head",
+  "incumbent_commit": "1a423ea08b1f0a25078728c59404c092c41090f1",
+  "decision": "Promote. Both preselected independent holdouts favored the candidate; second independently excludes parity and pooled paired 95% interval excludes parity. Heuristic point estimate improves with no material regression, latency p95 unchanged, parity tests pass."
+}
