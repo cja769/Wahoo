@@ -15,17 +15,22 @@ import java.util.HexFormat;
 public final class DensePolicy implements Policy {
     private static final int DENSE_MAGIC = 0x57414831; // WAH1
     private static final int SHARED_MAGIC = 0x57414832; // WAH2
+    private static final int RELATIONAL_MAGIC = 0x57414834; // WAH4
     private static final int PIECE_WIDTH = 16;
     private static final int CONTEXT_WIDTH = 48;
     private static final int MOVE_WIDTH = 48;
     private final Layer[] layers;
     private final String sha256;
+    private final Layer[] relational;
+    private final float residualScale;
     private final ThreadLocal<float[][]> activations;
     private final ThreadLocal<SharedBuffers> sharedBuffers;
 
-    private DensePolicy(Layer[] layers, String sha256) {
+    private DensePolicy(Layer[] layers, String sha256, Layer[] relational, float residualScale) {
         this.layers = layers;
         this.sha256 = sha256;
+        this.relational=relational;
+        this.residualScale=residualScale;
         sharedBuffers = layers.length == 4 ? ThreadLocal.withInitial(SharedBuffers::new) : null;
         activations = sharedBuffers != null ? null : ThreadLocal.withInitial(() -> {
             float[][] buffers = new float[layers.length][];
@@ -46,12 +51,12 @@ public final class DensePolicy implements Policy {
         try (var input = new DataInputStream(new BufferedInputStream(
             new DigestInputStream(Files.newInputStream(path), digest)))) {
             int magic = input.readInt();
-            if ((magic != DENSE_MAGIC && magic != SHARED_MAGIC) || input.readInt() != Decision.SCHEMA
+            if ((magic != DENSE_MAGIC && magic != SHARED_MAGIC && magic != RELATIONAL_MAGIC) || input.readInt() != Decision.SCHEMA
                 || input.readInt() != Decision.SIZE) {
                 throw new IOException("Incompatible Wahoo policy " + path);
             }
             Layer[] layers;
-            if (magic == SHARED_MAGIC) {
+            if (magic == SHARED_MAGIC || magic == RELATIONAL_MAGIC) {
                 layers = new Layer[] {
                     readLayer(input, 5, PIECE_WIDTH),
                     readLayer(input, 3 + 4 * (1 + PIECE_WIDTH), CONTEXT_WIDTH),
@@ -66,10 +71,17 @@ public final class DensePolicy implements Policy {
                     inputs = layers[i].outputs;
                 }
             }
+            Layer[] relational=null;
+            float residualScale=0f;
+            if (magic == RELATIONAL_MAGIC) {
+                residualScale=input.readFloat();
+                if (!Float.isFinite(residualScale) || residualScale<0f || residualScale>16f) throw new IOException("Invalid relational residual scale");
+                relational=new Layer[]{readLayer(input,57,48),readLayer(input,48,32),readLayer(input,32,1)};
+            }
             if (input.read() != -1) {
                 throw new IOException("Unexpected trailing data in Wahoo policy " + path);
             }
-            return new DensePolicy(layers, HexFormat.of().formatHex(digest.digest()));
+            return new DensePolicy(layers, HexFormat.of().formatHex(digest.digest()),relational,residualScale);
         }
     }
 
@@ -119,8 +131,40 @@ public final class DensePolicy implements Policy {
             layers[2].forward(buffers.move, buffers.hidden, true);
             layers[3].forward(buffers.hidden, buffers.score, false);
             buffers.logits[action] = buffers.score[0];
+            if (relational!=null) {
+                relationFeatures(observation,action,buffers.relation);
+                relational[0].forward(buffers.relation,buffers.relHidden1,true);
+                relational[1].forward(buffers.relHidden1,buffers.relHidden2,true);
+                relational[2].forward(buffers.relHidden2,buffers.relScore,true);
+                buffers.logits[action]+=residualScale*buffers.relScore[0];
+            }
         }
         return buffers.logits;
+    }
+
+    /** Schema-3 action-relative geometry supplied to learned residual only. No action is disallowed. */
+    static void relationFeatures(float[] obs,int action,float[] out) {
+        int owner=obs[2]==0?0:2,op=Decision.ACTION_OFFSET+action*Decision.ACTION_FEATURES;
+        System.arraycopy(obs,0,out,0,3);
+        System.arraycopy(obs,4+owner*21+action*5,out,3,5);
+        System.arraycopy(obs,op,out,8,Decision.ACTION_FEATURES);
+        int dest=Math.round(obs[op+2]*56f)-1;
+        boolean cap=obs[op+5]>0 && obs[op+6]>0 && obs[op+6]<.026f;
+        for(int s=0;s<4;s++){
+            int k=17+s*10,start=3+21*s;float home=0,safe=0,progress=0;int nb=0,na=0,eq=0,bmin=12,amin=12;
+            for(int p=0;p<4;p++){
+                int o=start+1+5*p;home+=obs[o];if(obs[o+2]>0)safe++;progress+=obs[o+3];
+                int pos=Math.round(obs[o+1]*56f)-1;
+                if(dest<0||pos<0)continue;
+                int b=(dest-pos+56)%56,a=(pos-dest+56)%56;
+                if(b==0)eq++;
+                if(b>0){bmin=Math.min(bmin,b);if(b<=6)nb++;}
+                if(a>0){amin=Math.min(amin,a);if(a<=6)na++;}
+            }
+            out[k]=home/4f;out[k+1]=safe/4f;out[k+2]=progress/4f;out[k+3]=obs[start];
+            out[k+4]=nb/4f;out[k+5]=na/4f;out[k+6]=eq/4f;out[k+7]=bmin/12f;out[k+8]=amin/12f;
+            out[k+9]=(dest==s*14 && (home>0 || (cap&&(s&1)==1)))?1f:0f;
+        }
     }
 
     private void sharedContext(float[] observation, SharedBuffers buffers) {
@@ -184,6 +228,7 @@ public final class DensePolicy implements Policy {
         final float[] hidden = new float[MOVE_WIDTH];
         final float[] score = new float[1];
         final float[] logits = new float[4];
+        final float[] relation=new float[57],relHidden1=new float[48],relHidden2=new float[32],relScore=new float[1];
     }
 
     public float[] logits(float[] observation) {
