@@ -168,8 +168,10 @@ class GameRulesTest {
         assertEquals(1, game.sixCount());
         game.advanceRoll();
         assertEquals(0, game.currentPlayer.seat());
-        assertTrue(game.awaitingHumanMove);
-        game.moveHuman("p0", 0);
+        assertFalse(game.awaitingHumanMove);
+        assertTrue(game.awaitingComputerMove);
+        assertThrows(IllegalArgumentException.class, () -> game.moveHuman("p0", 0));
+        game.moveComputer();
         assertEquals(1, game.turnCount());
         assertEquals(0, game.sixCount());
     }
@@ -178,10 +180,11 @@ class GameRulesTest {
     void invalidChoiceCannotAdvanceOrRerollAPendingDecision() {
         Game game = game(2, 1);
         Marble marble = place(game, 0, 2, 3);
+        place(game, 0, 1, 12);
         game.joinGame("Human", "p0");
         Game.GameState before = game.next();
         assertTrue(before.awaitingHumanMove);
-        assertEquals(4, game.actionMask());
+        assertEquals(6, game.actionMask());
         assertTrue(before.states.get(0).playerAreaPositions.get(0).isMovable);
 
         assertThrows(IllegalArgumentException.class, () -> game.moveHuman("p0", 0));
@@ -242,7 +245,9 @@ class GameRulesTest {
         assertEquals(1, game.actionMask());
         assertEquals(1, Decision.encode(game)[2]);
         assertThrows(IllegalArgumentException.class, () -> game.moveHuman("p0", 0));
-        game.moveHuman("p2", 0);
+        assertThrows(IllegalArgumentException.class, () -> game.moveHuman("p2", 0));
+        assertTrue(game.awaitingComputerMove);
+        game.moveComputer();
         assertTrue(game.isGameComplete());
         assertEquals(0, game.winningTeam());
         assertEquals(2, game.getWinningTeam().size());

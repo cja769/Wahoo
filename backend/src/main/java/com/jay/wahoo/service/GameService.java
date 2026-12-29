@@ -6,6 +6,7 @@ import com.jay.wahoo.Player;
 import com.jay.wahoo.ai.Decision;
 import com.jay.wahoo.ai.DensePolicy;
 import com.jay.wahoo.ai.LookaheadPolicy;
+import com.jay.wahoo.ai.ModelRelease;
 import com.jay.wahoo.ai.Policy;
 import com.jay.wahoo.config.PolicyConfig.BotPolicies;
 import com.jay.wahoo.controller.dto.JoinableGameList;
@@ -91,16 +92,21 @@ public class GameService {
         info.put("ppoPreview", computerPolicies.preview().isPresent());
         info.put("ppoDefaultLookahead", computerPolicies.defaultPolicy() instanceof LookaheadPolicy);
         if (computerPolicies.defaultPolicy() instanceof LookaheadPolicy search) {
-            info.put("ppoDefaultSha256", search.actorSha256());
+            addModelInfo(info, "ppoDefault", search.actorSha256());
         } else if (computerPolicies.defaultPolicy() instanceof DensePolicy actor) {
-            info.put("ppoDefaultSha256", actor.sha256());
+            addModelInfo(info, "ppoDefault", actor.sha256());
         }
         computerPolicies.preview().ifPresent(policy -> {
             if (policy instanceof DensePolicy actor) {
-                info.put("ppoPreviewSha256", actor.sha256());
+                addModelInfo(info, "ppoPreview", actor.sha256());
             }
         });
         return info;
+    }
+
+    private static void addModelInfo(Map<String, Object> info, String prefix, String sha256) {
+        info.put(prefix + "Sha256", sha256);
+        ModelRelease.find(sha256).ifPresent(release -> info.put(prefix + "Release", release));
     }
 
     public Game createGame(boolean preview) {

@@ -3,6 +3,15 @@ import './Home.css';
 import JoinGame from "./JoinGame";
 import {initSocket} from "../utility/webSocket";
 
+const modelLabel = (release, enabled) => {
+    if (!enabled) return "Heuristic";
+    if (!release) return "Unversioned model";
+    const date = new Date(release.releaseDate + "T00:00:00Z");
+    return release.version + " · " + date.toLocaleDateString("en-US", {
+        month: "short", day: "numeric", year: "numeric", timeZone: "UTC"
+    });
+};
+
 const Home = (props) => {
     const [games, setGames] = useState({
         games : []
@@ -98,9 +107,8 @@ const Home = (props) => {
                 <form className="create-game" onSubmit={createGame}>
                     <label htmlFor="ai-model">AI model</label>
                     <select id="ai-model" value={model} onChange={event => setModel(event.target.value)}>
-                        <option value="default">{bots.ppoDefaultLookahead ? "Strongest approved PPO + lookahead"
-                            : bots.ppoDefault ? "Strongest approved PPO" : "Heuristic"}</option>
-                        {bots.ppoPreview && <option value="earlier">Earlier PPO checkpoint</option>}
+                        <option value="default">{modelLabel(bots.ppoDefaultRelease, bots.ppoDefault)}</option>
+                        {bots.ppoPreview && <option value="earlier">{modelLabel(bots.ppoPreviewRelease, true)}</option>}
                     </select>
                     <button className="button" disabled={disableCreate}>Create Game</button>
                 </form>
@@ -116,7 +124,7 @@ const Home = (props) => {
                         return (
                             <div className="center" key={g.gameId}>
                                 <button className="joinable-game" onClick={onClick}>
-                                    {g.ppoPreview ? "Earlier PPO" : bots.ppoDefault ? "Approved PPO" : "Heuristic"} · {g.gameId.slice(0, 8)}
+                                    {g.ppoPreview ? modelLabel(bots.ppoPreviewRelease, true) : modelLabel(bots.ppoDefaultRelease, bots.ppoDefault)} · {g.gameId.slice(0, 8)}
                                 </button>
                             </div>
                         )

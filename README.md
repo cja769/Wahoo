@@ -35,8 +35,13 @@ before loading the page. Games and seats are in memory and reset on a restart.
 In the lobby, choose an AI model and select **Create Game**. Join that game
 and claim an available seat. Opposite seats are teammates, and bots fill any
 unclaimed seats when the game starts. The Docker image loads the approved
-five-space PPO actor with bounded lookahead on close moves. Select **Earlier
-PPO checkpoint** to compare the previous direct-scoring policy. For the
+five-space PPO actor with bounded lookahead on close moves. The alternate version/date option lets you compare the earlier direct-scoring policy.
+The version and release date identify the loaded actor by SHA-256 in
+`backend/src/main/resources/model-releases.properties`. When promoting a new
+actor, run `python training/register_model_release.py --date YYYY-MM-DD`
+with the promotion date before committing the deployment. This appends the
+next version for the new actor digest and preserves existing entries. The lobby never assigns an
+existing version to an unidentified actor. For the
 benchmarks and reproduction steps, see [the lookahead experiment](training/LOOKAHEAD.md).
 When running the jar outside Docker, set `WAHOO_POLICY_PATH` to load an
 approved model, `WAHOO_POLICY_VALUE_PATH` for its matching lookahead value head,

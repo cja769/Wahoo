@@ -186,7 +186,8 @@ public class Game {
         if (legalCount == 0) {
             finishRoll();
         } else {
-            awaitingHumanMove = currentPlayer.isHuman();
+            // A forced move uses the same delayed path as a bot; only real choices wait for a human.
+            awaitingHumanMove = currentPlayer.isHuman() && legalCount > 1;
             awaitingComputerMove = !awaitingHumanMove;
         }
     }
