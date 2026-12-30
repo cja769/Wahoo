@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-30",
+  "incumbent_commit": "b5749d0938badd9d6b8a2c1ed26cd05289291101",
+  "incumbent_actor_sha256": "fe30dd5e7c2dfd8d51e1c428ae172def4d9ca5e6957e1bea9875542f5a8fb1a0",
+  "incumbent_value_sha256": "727259cf85407936f0ca09378c42930b15c39b988251596a2ce55c12d8cbdf12",
+  "candidate": "fresh mixed-Q actor epoch 8 with outcome-trained value epoch 1",
+  "actor_sha256": "4f889e532428d146a662ab78d375dd2d92741a34d2d4562041921b376c74a426",
+  "value_sha256": "74e4ef940570710d245edf56f9f7a1a1a6ed1e07eac773e9da37ab411714cf5c",
+  "training": {
+    "actor_seed": 2026124300,
+    "actor_epoch": 8,
+    "fresh_short_q_source_games": 512,
+    "fresh_short_q_matched_action_states": 71179,
+    "fresh_terminal_source_games": 192,
+    "fresh_terminal_states": 2259,
+    "historical_regularizer_states": 6026,
+    "actor_loss_weights": [
+      0.55,
+      0.25,
+      0.2
+    ],
+    "actor_kl_anchor": 0.09,
+    "actor_lr": 0.00018,
+    "critic_seed": 2026124410,
+    "critic_source_games": 1024,
+    "critic_positions": 182338,
+    "critic_epoch": 1,
+    "weighted_validation_mse_before": 0.695672,
+    "weighted_validation_mse_after": 0.693731,
+    "critic_lr": 0.0001,
+    "other_ppo_new_decisions": 524288,
+    "other_ppo_completed_games": 3006,
+    "hard_disagreement_source_games": 128,
+    "hard_disagreement_positions": 714,
+    "selection": "weighted validation, fixed dev 4411, crossdev 4412; no independent test used for selection"
+  },
+  "holdouts": [
+    {
+      "seed": 2026124413,
+      "wins": 8352,
+      "games": 16384,
+      "paired_bootstrap_95": [
+        0.5028076171875,
+        0.5167236328125
+      ]
+    },
+    {
+      "seed": 2026124414,
+      "wins": 8246,
+      "games": 16384,
+      "paired_bootstrap_95": [
+        0.4962158203125,
+        0.5103759765625
+      ]
+    }
+  ],
+  "pooled": {
+    "wins": 16598,
+    "games": 32768,
+    "win_rate": 0.50653076171875,
+    "paired_bootstrap_95": [
+      0.501556396484375,
+      0.511474609375
+    ],
+    "gate": true
+  },
+  "parity": {
+    "actor": {
+      "decisions": 384,
+      "max_error": 1.1444091796875e-05,
+      "sha256": "4f889e532428d146a662ab78d375dd2d92741a34d2d4562041921b376c74a426"
+    },
+    "value": {
+      "positions": 8192,
+      "max_error": 3.5762786865234375e-07,
+      "range": [
+        -1.0731571912765503,
+        0.40338313579559326
+      ]
+    }
+  },
+  "equivalence": {
+    "games": 128,
+    "seed": 2026124440,
+    "same_outcomes": true
+  },
+  "regression": {
+    "heuristic": {
+      "candidate": 0.7105712890625,
+      "incumbent": 0.7054443359375,
+      "diff": 0.005126953125,
+      "paired95": [
+        -0.006591796875,
+        0.016845703125
+      ]
+    },
+    "historical": {
+      "candidate": 0.516845703125,
+      "incumbent": 0.520263671875,
+      "diff": -0.00341796875,
+      "paired95": [
+        -0.021240234375,
+        0.0146484375
+      ]
+    }
+  },
+  "latency": {
+    "2026124443": {
+      "candidate": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "incumbent": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "candidate_search_fraction": 0.16988377854858328,
+      "incumbent_search_fraction": 0.1812013956988757
+    },
+    "2026124444": {
+      "candidate": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "incumbent": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "candidate_search_fraction": 0.1703284775778349,
+      "incumbent_search_fraction": 0.17797523198294737
+    }
+  },
+  "tests": "14 passed",
+  "rules_schema": 3,
+  "lookahead": "unchanged deep 16 rolls, 12 matched samples and heuristic continuation"
+}
