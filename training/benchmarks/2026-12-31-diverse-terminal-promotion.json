@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-31",
+  "release": "v12",
+  "incumbent_commit": "cc6ba3ef371fed8df8f2dac450a5e647f982530f",
+  "incumbent_actor_sha256": "4f889e532428d146a662ab78d375dd2d92741a34d2d4562041921b376c74a426",
+  "incumbent_value_sha256": "74e4ef940570710d245edf56f9f7a1a1a6ed1e07eac773e9da37ab411714cf5c",
+  "candidate": "diverse terminal-return, actor epoch 12",
+  "actor_sha256": "99b6e6c7ae27b64a4181aed8ef1818eeeebd650ccfb91a21946578a3832583b3",
+  "value_sha256": "85f0583b25db2e327d3964c612c6e95db07da6f5124db927bef80648f8b587fc",
+  "training": {
+    "fresh_ppo_decisions": 4194304,
+    "finished_ppo_games": 23662,
+    "separate_source_games": 1792,
+    "diverse_terminal_source_games": 128,
+    "diverse_terminal_matched_decisions": 1183,
+    "terminal_action_continuations": 271296,
+    "terminal_trials_per_distinct_action": 96,
+    "actor_epoch": 12,
+    "actor_seed": 2026126310,
+    "loss_weights": {
+      "terminal": 0.6,
+      "short_q": 0.3,
+      "historical_terminal": 0.1
+    },
+    "anchor": 0.18,
+    "lr": 7e-05
+  },
+  "development": {
+    "seed": 2026126311,
+    "wins": 1046,
+    "games": 2048,
+    "cross_seed": 2026126312,
+    "cross_wins": 2127,
+    "cross_games": 4096
+  },
+  "holdouts": [
+    {
+      "seed": 2026126313,
+      "games": 16384,
+      "wins": 8321,
+      "losses": 8055,
+      "unfinished": 8,
+      "win_rate": 0.50787353515625,
+      "win_rate_ci95": [
+        0.50067138671875,
+        0.5150146484375
+      ],
+      "unfinished_rate": 0.00048828125,
+      "mean_turns": 462.5479736328125,
+      "mean_rolls": 555.0740966796875,
+      "mean_completed": 6.64178466796875,
+      "mean_opponent_completed": 6.593505859375
+    },
+    {
+      "seed": 2026126314,
+      "games": 16384,
+      "wins": 8318,
+      "losses": 8060,
+      "unfinished": 6,
+      "win_rate": 0.5076904296875,
+      "win_rate_ci95": [
+        0.500732421875,
+        0.51458740234375
+      ],
+      "unfinished_rate": 0.0003662109375,
+      "mean_turns": 461.9569091796875,
+      "mean_rolls": 554.3472290039062,
+      "mean_completed": 6.65673828125,
+      "mean_opponent_completed": 6.60833740234375
+    }
+  ],
+  "pooled": {
+    "wins": 16639,
+    "games": 32768,
+    "win_rate": 0.507781982421875,
+    "paired95": [
+      0.50274658203125,
+      0.51275634765625
+    ],
+    "unfinished": 14,
+    "both_independent_significant": true
+  },
+  "parity": {
+    "actor": {
+      "decisions": 384,
+      "max_error": 7.62939453125e-06,
+      "sha256": "99b6e6c7ae27b64a4181aed8ef1818eeeebd650ccfb91a21946578a3832583b3"
+    },
+    "value": {
+      "positions": 8192,
+      "max_error": 2.980232238769531e-07,
+      "range": [
+        -1.0404913425445557,
+        0.29140782356262207
+      ]
+    }
+  },
+  "production_equivalence_games": 128,
+  "regression": {
+    "heuristic": {
+      "candidate": 0.7105712890625,
+      "incumbent": 0.7125244140625,
+      "diff": -0.001953125,
+      "paired95": [
+        -0.0146484375,
+        0.010498046875
+      ]
+    },
+    "historical": {
+      "candidate": 0.538330078125,
+      "incumbent": 0.5341796875,
+      "diff": 0.004150390625,
+      "paired95": [
+        -0.01513671875,
+        0.023193359375
+      ]
+    }
+  },
+  "regression_seeds": [
+    2026126321,
+    2026126322
+  ],
+  "latency": {
+    "2026126331": {
+      "candidate": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "incumbent": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "candidate_search_fraction": 0.16097137138017883,
+      "incumbent_search_fraction": 0.16943214716186228
+    },
+    "2026126332": {
+      "candidate": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "incumbent": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "candidate_search_fraction": 0.16342386974977902,
+      "incumbent_search_fraction": 0.16843826655764513
+    }
+  },
+  "tests": "14 passed",
+  "no_rule_change": true
+}
