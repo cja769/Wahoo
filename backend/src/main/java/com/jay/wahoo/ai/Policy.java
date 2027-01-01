@@ -23,7 +23,14 @@ public interface Policy {
         return best;
     }
 
-    Policy HEURISTIC = (observation, mask) -> {
+    Policy HEURISTIC = new Policy() {
+        @Override
+        public int choose(Game game) {
+            return choose(Decision.encodeHeuristicActions(game), game.actionMask());
+        }
+
+        @Override
+        public int choose(float[] observation, int mask) {
         float[] scores = new float[4];
         for (int action = 0; action < 4; action++) {
             int i = Decision.ACTION_OFFSET + action * Decision.ACTION_FEATURES;
@@ -32,5 +39,6 @@ public interface Policy {
                 - 3 * observation[i + 7] - 1.2f * observation[i + 8];
         }
         return bestLegal(scores, mask);
+        }
     };
 }

@@ -20,6 +20,18 @@ public final class Decision {
             throw new IllegalStateException("Observation requires a legal decision");
         }
         float[] observation = encodeBoard(game);
+        return encodeActions(game, observation);
+    }
+
+    // The heuristic only reads action features. Avoid computing the unused full board threat map.
+    static float[] encodeHeuristicActions(Game game) {
+        if (game.legalCount() == 0) {
+            throw new IllegalStateException("Observation requires a legal decision");
+        }
+        return encodeActions(game, new float[SIZE]);
+    }
+
+    private static float[] encodeActions(Game game, float[] observation) {
         Player actor = game.currentPlayer;
         int index = ACTION_OFFSET;
         for (int action = 0; action < 4; action++) {

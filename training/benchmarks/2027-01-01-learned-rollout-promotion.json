@@ -1,0 +1,203 @@
+{
+  "date": "2027-01-01",
+  "release": "v13",
+  "incumbent_commit": "da495c4338ec8725ff61857852795e9ce8a95dc6",
+  "incumbent_actor_sha256": "99b6e6c7ae27b64a4181aed8ef1818eeeebd650ccfb91a21946578a3832583b3",
+  "incumbent_value_sha256": "85f0583b25db2e327d3964c612c6e95db07da6f5124db927bef80648f8b587fc",
+  "candidate": "learned-rollout expert distillation root actor epoch12; standard deployed search",
+  "actor_sha256": "b1a71feac1b3cb570b8036ab393d9b4dd3f925218d43814fb24f02a2c28b8113",
+  "value_sha256": "932aec5ca82f21a8ff1361237f242519f8f66c30887d34bdc3b5c5f7c9649110",
+  "training": {
+    "compact_surrogate_source_games": 512,
+    "compact_surrogate_decisions": 188182,
+    "heldout_decisions": 23681,
+    "heldout_agreement": 0.9174443483,
+    "heuristic_agreement": 0.74076265097,
+    "compact_java_parity_decisions": 1024,
+    "expert_source_games": 256,
+    "expert_decisions": 93815,
+    "expert_overrides": 805,
+    "expert_rolls": 24,
+    "expert_samples": 18,
+    "actor_epochs": 12,
+    "actor_seed": 2027010320,
+    "compact_surrogate_sha256": "fd7336c9a1766c2f50648c7827fae0611434e57a67ca0c3af091d1c32d98fb62"
+  },
+  "development": {
+    "seed": 2027010321,
+    "wins": 1058,
+    "games": 2048,
+    "cross_seed": 2027010322,
+    "cross_wins": 2052,
+    "cross_games": 4096
+  },
+  "holdouts": [
+    {
+      "seed": 2027010323,
+      "games": 16384,
+      "wins": 8208,
+      "losses": 8165,
+      "unfinished": 11,
+      "win_rate": 0.5009765625,
+      "win_rate_ci95": [
+        0.4940185546875,
+        0.5078125
+      ],
+      "unfinished_rate": 0.00067138671875,
+      "mean_turns": 473.02740478515625,
+      "mean_rolls": 567.5252685546875,
+      "mean_completed": 6.5977783203125,
+      "mean_opponent_completed": 6.60113525390625
+    },
+    {
+      "seed": 2027010324,
+      "games": 16384,
+      "wins": 8337,
+      "losses": 8036,
+      "unfinished": 11,
+      "win_rate": 0.50885009765625,
+      "win_rate_ci95": [
+        0.501953125,
+        0.5157470703125
+      ],
+      "unfinished_rate": 0.00067138671875,
+      "mean_turns": 472.1312255859375,
+      "mean_rolls": 566.6055297851562,
+      "mean_completed": 6.6053466796875,
+      "mean_opponent_completed": 6.56573486328125
+    }
+  ],
+  "pooled": {
+    "wins": 16545,
+    "games": 32768,
+    "win_rate": 0.504913330078125,
+    "paired95": [
+      0.5000297546386718,
+      0.509765625
+    ],
+    "unfinished": 22,
+    "both_favorable": true,
+    "one_independent_significant": true
+  },
+  "parity": {
+    "actor": {
+      "decisions": 384,
+      "max_error": 1.1444091796875e-05,
+      "sha256": "b1a71feac1b3cb570b8036ab393d9b4dd3f925218d43814fb24f02a2c28b8113"
+    },
+    "value": {
+      "positions": 8192,
+      "max_error": 2.980232238769531e-07,
+      "range": [
+        -1.0404913425445557,
+        0.29140782356262207
+      ]
+    }
+  },
+  "production_equivalence_games": 128,
+  "regression": {
+    "heuristic": {
+      "candidate": 0.714111328125,
+      "incumbent": 0.708740234375,
+      "diff": 0.00537109375,
+      "paired95": [
+        -0.0062255859375,
+        0.01708984375
+      ]
+    },
+    "historical": {
+      "candidate": 0.558837890625,
+      "incumbent": 0.537109375,
+      "diff": 0.021728515625,
+      "paired95": [
+        0.00439453125,
+        0.039306640625
+      ]
+    }
+  },
+  "regression_seeds": [
+    2027010341,
+    2027010342
+  ],
+  "initial_latency_gate_failed": {
+    "2027010343": {
+      "candidate": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 4.194304
+      },
+      "incumbent": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "candidate_search_fraction": 0.16917878309811113,
+      "incumbent_search_fraction": 0.16159004947715258
+    },
+    "2027010344": {
+      "candidate": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "incumbent": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 2.097152,
+        "p99_upper_ms": 2.097152
+      },
+      "candidate_search_fraction": 0.16955466804088293,
+      "incumbent_search_fraction": 0.1603478776707874
+    }
+  },
+  "optimization": {
+    "description": "Heuristic action-only encoding avoids unused full-board threat map; exact action feature math and move scoring unchanged. All policies retain all legal moves.",
+    "action_parity": {
+      "games": 512,
+      "action_feature_and_choice_parity_decisions": 243255,
+      "exact": true
+    },
+    "old_optimized_game_equivalence_seed": 2027010350,
+    "identical_game_outcomes": 1024,
+    "new_ABBA_latency": {
+      "2027010351": {
+        "candidate": {
+          "p50_upper_ms": 0.131072,
+          "p95_upper_ms": 1.048576,
+          "p99_upper_ms": 2.097152
+        },
+        "incumbent": {
+          "p50_upper_ms": 0.131072,
+          "p95_upper_ms": 2.097152,
+          "p99_upper_ms": 2.097152
+        },
+        "candidate_search_fraction": 0.1732298512533577,
+        "incumbent_search_fraction": 0.1597613939615928
+      },
+      "2027010352": {
+        "candidate": {
+          "p50_upper_ms": 0.131072,
+          "p95_upper_ms": 1.048576,
+          "p99_upper_ms": 2.097152
+        },
+        "incumbent": {
+          "p50_upper_ms": 0.131072,
+          "p95_upper_ms": 2.097152,
+          "p99_upper_ms": 2.097152
+        },
+        "candidate_search_fraction": 0.1713081849340195,
+        "incumbent_search_fraction": 0.16003647313287248
+      }
+    },
+    "new_ABBA_seeds": [
+      2027010351,
+      2027010352
+    ],
+    "optimized_production_tests": "14 passed",
+    "source_sha256": {
+      "Decision.java": "8fd0bc9de892c8aee58a686dd213dadf9b94ac50ab0f17a77bfc73e0923e80c5",
+      "Policy.java": "d13ec12c57c8aa67394bccb2b26b337a3e5b7871d66095493c46512cfa6b2f68"
+    }
+  },
+  "tests": "14 passed original and 14 passed optimized",
+  "no_rule_change": true
+}
