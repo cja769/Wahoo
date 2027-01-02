@@ -1,0 +1,275 @@
+{
+  "date": "2027-01-02",
+  "release": "v14",
+  "incumbent_commit": "fd80b9ffa00917aada10c9ba6c27b077d91fb4c1",
+  "incumbent_actor_sha256": "b1a71feac1b3cb570b8036ab393d9b4dd3f925218d43814fb24f02a2c28b8113",
+  "incumbent_value_sha256": "932aec5ca82f21a8ff1361237f242519f8f66c30887d34bdc3b5c5f7c9649110",
+  "candidate": "outcome-trained compact rollout distilled root actor epoch12 + fresh candidate-specific critic epoch3; standard deployed search",
+  "actor_sha256": "24ac59a0065b4142dc75a6079005dd6f5c589294a7ae06a2ce65ff3d1e400e41",
+  "value_sha256": "746b59b2e8ceb730c0e2cc02e57a4307a837ae40a590f3c3becfe153f35ed084",
+  "training": {
+    "outcome_guided_compact_teacher_epochs": 8,
+    "expert_source_games": 256,
+    "expert_decisions": 94120,
+    "expert_overrides": 895,
+    "expert_rolls": 24,
+    "expert_samples": 18,
+    "actor_epochs": 12,
+    "actor_seed": 2027012160,
+    "critic_source_games": 1024,
+    "critic_outcome_snapshots": 189056,
+    "critic_epoch": 3,
+    "critic_seed": 2027012190,
+    "critic_metrics": [
+      {
+        "epoch": 0,
+        "validation_mse": 0.7677004933357239,
+        "baseline_mse": 0.7677004933357239,
+        "weighted_mse": 0.7295877933502197,
+        "baseline_weighted_mse": 0.7295877933502197,
+        "mean_pred": -0.06643792986869812,
+        "mean_target": 0.010639188811182976,
+        "range": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "epoch": 1,
+        "validation_mse": 0.7546807527542114,
+        "baseline_mse": 0.7677004933357239,
+        "weighted_mse": 0.7164166569709778,
+        "baseline_weighted_mse": 0.7295877933502197,
+        "mean_pred": -0.02025955356657505,
+        "mean_target": 0.010639188811182976,
+        "range": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "epoch": 2,
+        "validation_mse": 0.7541860342025757,
+        "baseline_mse": 0.7677004933357239,
+        "weighted_mse": 0.7156802415847778,
+        "baseline_weighted_mse": 0.7295877933502197,
+        "mean_pred": -0.019019827246665955,
+        "mean_target": 0.010639188811182976,
+        "range": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "epoch": 3,
+        "validation_mse": 0.7546495795249939,
+        "baseline_mse": 0.7677004933357239,
+        "weighted_mse": 0.7159819602966309,
+        "baseline_weighted_mse": 0.7295877933502197,
+        "mean_pred": -0.021774906665086746,
+        "mean_target": 0.010639188811182976,
+        "range": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "epoch": 4,
+        "validation_mse": 0.7546930909156799,
+        "baseline_mse": 0.7677004933357239,
+        "weighted_mse": 0.715944766998291,
+        "baseline_weighted_mse": 0.7295877933502197,
+        "mean_pred": -0.016985377296805382,
+        "mean_target": 0.010639188811182976,
+        "range": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "epoch": 5,
+        "validation_mse": 0.7548068761825562,
+        "baseline_mse": 0.7677004933357239,
+        "weighted_mse": 0.7159237265586853,
+        "baseline_weighted_mse": 0.7295877933502197,
+        "mean_pred": -0.018765663728117943,
+        "mean_target": 0.010639188811182976,
+        "range": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "epoch": 6,
+        "validation_mse": 0.7549927830696106,
+        "baseline_mse": 0.7677004933357239,
+        "weighted_mse": 0.7159876227378845,
+        "baseline_weighted_mse": 0.7295877933502197,
+        "mean_pred": -0.02094993181526661,
+        "mean_target": 0.010639188811182976,
+        "range": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "epoch": 7,
+        "validation_mse": 0.7549699544906616,
+        "baseline_mse": 0.7677004933357239,
+        "weighted_mse": 0.7159121632575989,
+        "baseline_weighted_mse": 0.7295877933502197,
+        "mean_pred": -0.01753624528646469,
+        "mean_target": 0.010639188811182976,
+        "range": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "epoch": 8,
+        "validation_mse": 0.7552937269210815,
+        "baseline_mse": 0.7677004933357239,
+        "weighted_mse": 0.716151237487793,
+        "baseline_weighted_mse": 0.7295877933502197,
+        "mean_pred": -0.022012032568454742,
+        "mean_target": 0.010639188811182976,
+        "range": [
+          -1.0,
+          1.0
+        ]
+      }
+    ]
+  },
+  "development": {
+    "seed": 2027012191,
+    "wins": 1057,
+    "games": 2048,
+    "cross_seed": 2027012192,
+    "cross_wins": 2089,
+    "cross_games": 4096
+  },
+  "holdouts": [
+    {
+      "seed": 2027012193,
+      "games": 16384,
+      "wins": 8471,
+      "losses": 7903,
+      "unfinished": 10,
+      "win_rate": 0.51702880859375,
+      "win_rate_ci95": [
+        0.5101318359375,
+        0.52386474609375
+      ],
+      "unfinished_rate": 0.0006103515625,
+      "mean_turns": 474.56243896484375,
+      "mean_rolls": 569.3848266601562,
+      "mean_completed": 6.6339111328125,
+      "mean_opponent_completed": 6.53436279296875
+    },
+    {
+      "seed": 2027012194,
+      "games": 16384,
+      "wins": 8318,
+      "losses": 8047,
+      "unfinished": 19,
+      "win_rate": 0.5076904296875,
+      "win_rate_ci95": [
+        0.500732421875,
+        0.51458740234375
+      ],
+      "unfinished_rate": 0.00115966796875,
+      "mean_turns": 475.16986083984375,
+      "mean_rolls": 569.9777221679688,
+      "mean_completed": 6.60455322265625,
+      "mean_opponent_completed": 6.5467529296875
+    }
+  ],
+  "pooled": {
+    "wins": 16789,
+    "games": 32768,
+    "win_rate": 0.512359619140625,
+    "paired95": [
+      0.507476806640625,
+      0.51727294921875
+    ],
+    "unfinished": 29,
+    "both_favorable": true,
+    "both_independent_significant": true
+  },
+  "parity": {
+    "actor": {
+      "decisions": 384,
+      "max_error": 9.5367431640625e-06,
+      "sha256": "24ac59a0065b4142dc75a6079005dd6f5c589294a7ae06a2ce65ff3d1e400e41"
+    },
+    "value": {
+      "positions": 8192,
+      "max_error": 3.5762786865234375e-07,
+      "range": [
+        -1.07088041305542,
+        0.4727477729320526
+      ]
+    }
+  },
+  "production_equivalence_games": 128,
+  "regression": {
+    "heuristic": {
+      "candidate": 0.7242431640625,
+      "incumbent": 0.714111328125,
+      "diff": 0.0101318359375,
+      "paired95": [
+        -0.00146484375,
+        0.021728515625
+      ]
+    },
+    "historical": {
+      "candidate": 0.55078125,
+      "incumbent": 0.54541015625,
+      "diff": 0.00537109375,
+      "paired95": [
+        -0.0126953125,
+        0.02392578125
+      ]
+    }
+  },
+  "regression_seeds": [
+    2027012201,
+    2027012202
+  ],
+  "latency": {
+    "2027012203": {
+      "candidate": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 1.048576,
+        "p99_upper_ms": 2.097152
+      },
+      "incumbent": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 1.048576,
+        "p99_upper_ms": 2.097152
+      },
+      "candidate_search_fraction": 0.18022987541423718,
+      "incumbent_search_fraction": 0.1651021937310078
+    },
+    "2027012204": {
+      "candidate": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 1.048576,
+        "p99_upper_ms": 2.097152
+      },
+      "incumbent": {
+        "p50_upper_ms": 0.131072,
+        "p95_upper_ms": 1.048576,
+        "p99_upper_ms": 2.097152
+      },
+      "candidate_search_fraction": 0.17890351855984526,
+      "incumbent_search_fraction": 0.16627764931722003
+    }
+  },
+  "ABBA_seeds": [
+    2027012203,
+    2027012204
+  ],
+  "tests": "14 passed",
+  "no_rule_change": true
+}
